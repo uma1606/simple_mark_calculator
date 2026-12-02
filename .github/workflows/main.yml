@@ -13,4 +13,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: CI check
-        run: echo "Continuous Integratiion Successful" 
+        run: echo "Continuous Integration Successful" 
